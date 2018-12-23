@@ -1,2 +1,1 @@
-- 分支管理
-- 代码规范
+- [分支管理](https://github.com/ms-design/ms-design/wiki/%E5%88%86%E6%94%AF%E7%AE%A1%E7%90%86)
