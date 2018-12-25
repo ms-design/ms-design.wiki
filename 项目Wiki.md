@@ -1,5 +1,5 @@
 - [分支管理](https://github.com/ms-design/ms-design/wiki/%E5%88%86%E6%94%AF%E7%AE%A1%E7%90%86)
-- [项目目录](https://github.com/ms-design/ms-design/wiki/%E9%A1%B9%E7%9B%AE%E7%9B%AE%E5%BD%95)
+- [项目目录说明](https://github.com/ms-design/ms-design/wiki/%E9%A1%B9%E7%9B%AE%E7%9B%AE%E5%BD%95%E8%AF%B4%E6%98%8E)
 - [JavaScript规范](https://github.com/ms-design/ms-design/wiki/JavaScript%E8%A7%84%E8%8C%83)
 - [CSS & Less规范](https://github.com/ms-design/ms-design/wiki/CSS-&-Less%E8%A7%84%E8%8C%83)
 - [视觉设计稿](https://github.com/ms-design/ms-design/wiki/%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1%E7%A8%BF)
