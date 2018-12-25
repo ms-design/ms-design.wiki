@@ -1,3 +1,4 @@
+- [开发必读](https://github.com/ms-design/ms-design/wiki/%E5%BC%80%E5%8F%91%E5%BF%85%E8%AF%BB)
 - [分支管理](https://github.com/ms-design/ms-design/wiki/%E5%88%86%E6%94%AF%E7%AE%A1%E7%90%86)
 - [项目目录说明](https://github.com/ms-design/ms-design/wiki/%E9%A1%B9%E7%9B%AE%E7%9B%AE%E5%BD%95%E8%AF%B4%E6%98%8E)
 - [JavaScript规范](https://github.com/ms-design/ms-design/wiki/JavaScript%E8%A7%84%E8%8C%83)
